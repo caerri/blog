@@ -73,7 +73,7 @@ group :test do
   gem "factory_bot_rails", "~> 6.2"
 
   # Faker for generating test data
-  gem "faker", "~> 3.2"
+  gem "faker", "~> 3.5"
 
   # Shoulda matchers for model assertions
   gem "shoulda-matchers", "~> 6.4.0"
